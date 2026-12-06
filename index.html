@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#171717">
+  <meta name="google-site-verification" content="fNq7ZAaKTW3G7jot76HpxdpZGxvkT7mriY3o6gIcyLg" />
+  <title data-i18n="meta.title">جيانا ستور | تسوق أونلاين بأفضل الأسعار</title>
+  <meta name="description" content="تسوق أونلاين في السعودية مع جيانا ستور. منتجات مختارة وعروض مميزة وشحن سريع.">
+  <script type="application/ld+json" id="productSchema">{}</script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page-shell" id="top">
+    <div class="top-strip">
+      <div class="container top-strip-inner">
+        <span data-i18n="announcement.primary">التوصيل بالمجان والدفع عند الاستلام</span>
+        <span class="strip-separator" aria-hidden="true"></span>
+        <strong data-i18n="announcement.action">أسرع واطلب الآن</strong>
+        <span class="strip-separator" aria-hidden="true"></span>
+        <span data-i18n="announcement.shipping">شحن سريع إلى جميع مناطق المملكة</span>
+      </div>
+    </div>
+
+    <header class="site-header">
+      <div class="container header-main">
+        <button class="menu-toggle" id="menuButton" type="button" aria-label="فتح القائمة" data-i18n-aria-label="header.menu">
+          <span></span><span></span><span></span>
+        </button>
+        <a class="wordmark" href="#top" aria-label="جيانا ستور" data-i18n-aria-label="brand.name">
+          <span class="wordmark-symbol" aria-hidden="true">ج</span>
+          <span class="wordmark-text"><b data-i18n="brand.name">جيانا</b><small data-i18n="brand.store">ستور</small></span>
+        </a>
+        <nav class="main-nav" id="mainNav" aria-label="التنقل الرئيسي">
+          <a class="active" href="#top" data-i18n="nav.home">الرئيسية</a>
+          <a href="#categories" data-i18n="nav.categories">التصنيفات</a>
+          <a href="#featured" data-i18n="nav.offers">العروض</a>
+          <a href="#footer" data-i18n="nav.contact">تواصل معنا</a>
+        </nav>
+        <div class="header-tools">
+          <button class="tool-button" id="searchButton" type="button" aria-label="البحث" data-i18n-aria-label="header.search">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m16 16 5 5"></path></svg>
+          </button>
+          <button class="bag-button" id="cartButton" type="button" aria-label="سلة التسوق" data-i18n-aria-label="header.cart">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h2l1.6 10.2a2 2 0 0 0 2 1.7h7.8a2 2 0 0 0 1.9-1.5L21 8H7"></path><circle cx="10" cy="20" r="1"></circle><circle cx="18" cy="20" r="1"></circle></svg>
+            <span id="cartCount">0</span>
+          </button>
+        </div>
+      </div>
+      <form class="search-bar" id="searchForm" role="search">
+        <div class="container search-inner">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m16 16 5 5"></path></svg>
+          <label class="sr-only" for="searchInput" data-i18n="header.searchLabel">ابحث عن منتج</label>
+          <input id="searchInput" type="search" autocomplete="off" placeholder="ابحث عن منتج أو تصنيف" data-i18n-placeholder="header.searchPlaceholder">
+          <button id="clearSearch" type="button" aria-label="مسح البحث" data-i18n-aria-label="header.clear">×</button>
+        </div>
+      </form>
+    </header>
+
+    <main>
+      <section class="hero container" aria-labelledby="heroTitle">
+        <div class="hero-copy">
+          <p class="overline" data-i18n="hero.eyebrow">اختيارات تستحقها</p>
+          <h1 id="heroTitle"><span data-i18n="hero.titleLine">كل ما تحبه</span><br><em data-i18n="hero.titleEm">في مكان واحد</em></h1>
+          <p class="hero-description" data-i18n="hero.description">منتجات عملية وعصرية بأسعار مميزة، تصل إلى باب منزلك في السعودية.</p>
+          <div class="hero-actions">
+            <a class="button button-light" href="#featured"><span data-i18n="hero.cta">اكتشف العروض</span><span aria-hidden="true">←</span></a>
+            <span class="hero-note"><i aria-hidden="true">✓</i><span data-i18n="hero.trust">دفع عند الاستلام متاح</span></span>
+          </div>
+        </div>
+        <div class="hero-gallery" aria-label="صور مختارة من منتجات جيانا ستور" data-i18n-aria-label="hero.imageAlt">
+          <div class="slide-track" id="slideTrack"></div>
+          <div class="slider-controls">
+            <button id="prevSlide" type="button" aria-label="الصورة السابقة" data-i18n-aria-label="slider.previous">→</button>
+            <div class="slide-dots" id="slideDots" aria-label="اختيار الصورة" data-i18n-aria-label="slider.choose"></div>
+            <button id="nextSlide" type="button" aria-label="الصورة التالية" data-i18n-aria-label="slider.next">←</button>
+          </div>
+        </div>
+        <span class="hero-stamp" aria-hidden="true">J<br><small>STORE</small></span>
+      </section>
+
+      <section class="section container" id="categories" aria-labelledby="categoriesTitle">
+        <div class="section-intro">
+          <div><p class="section-label" data-i18n="categories.kicker">تسوق حسب اهتمامك</p><h2 id="categoriesTitle" data-i18n="categories.title">هنا تجد التصنيفات</h2></div>
+          <p class="section-aside" data-i18n="categories.description">مجموعة منتقاة لأيام أجمل وأسهل.</p>
+        </div>
+        <div class="category-grid" id="categoryGrid"></div>
+      </section>
+
+      <section class="featured-section" id="featured" aria-labelledby="featuredTitle">
+        <div class="container">
+          <div class="section-intro inverse-intro">
+            <div><p class="section-label" data-i18n="featured.kicker">اختيارات الأسبوع</p><h2 id="featuredTitle" data-i18n="featured.title">عروض مميزة</h2></div>
+            <div class="filter-pills" id="filterPills" role="tablist" aria-label="تصفية المنتجات"></div>
+          </div>
+          <div class="product-grid" id="featuredGrid"></div>
+        </div>
+      </section>
+
+      <section class="section container product-section" aria-labelledby="mobileTitle">
+        <div class="section-intro"><div><p class="section-label" data-i18n="sections.mobile.kicker">تقنية يومية</p><h2 id="mobileTitle" data-i18n="sections.mobile.title">جوالات وتابلت</h2></div><a class="arrow-link" href="#featured"><span data-i18n="common.shopNow">تسوق الآن</span> <b aria-hidden="true">←</b></a></div>
+        <div class="product-grid" id="mobileGrid"></div>
+      </section>
+
+      <section class="section section-warm product-section" aria-labelledby="carTitle">
+        <div class="container"><div class="section-intro"><div><p class="section-label" data-i18n="sections.car.kicker">لرحلات أسهل</p><h2 id="carTitle" data-i18n="sections.car.title">اكسسوارات السيارات</h2></div><a class="arrow-link" href="#featured"><span data-i18n="common.shopNow">تسوق الآن</span> <b aria-hidden="true">←</b></a></div><div class="product-grid" id="carGrid"></div></div>
+      </section>
+
+      <section class="section container product-section" aria-labelledby="islamicTitle">
+        <div class="section-intro"><div><p class="section-label" data-i18n="sections.islamic.kicker">هدايا ذات معنى</p><h2 id="islamicTitle" data-i18n="sections.islamic.title">منتجات إسلامية</h2></div><a class="arrow-link" href="#featured"><span data-i18n="common.shopNow">تسوق الآن</span> <b aria-hidden="true">←</b></a></div><div class="product-grid three-grid" id="islamicGrid"></div>
+      </section>
+
+      <section class="service-band">
+        <div class="container service-grid">
+          <div><span class="service-number">01</span><h3 data-i18n="benefits.shippingTitle">شحن سريع</h3><p data-i18n="benefits.shippingText">إلى جميع مناطق المملكة</p></div>
+          <div><span class="service-number">02</span><h3 data-i18n="benefits.paymentTitle">دفع آمن</h3><p data-i18n="benefits.paymentText">الدفع عند الاستلام متاح</p></div>
+          <div><span class="service-number">03</span><h3 data-i18n="benefits.returnTitle">تسوق بثقة</h3><p data-i18n="benefits.returnText">سياسة استبدال واسترجاع</p></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer" id="footer">
+      <div class="container footer-top">
+        <div class="footer-brand"><a class="wordmark wordmark-light" href="#top"><span class="wordmark-symbol" aria-hidden="true">ج</span><span class="wordmark-text"><b data-i18n="brand.name">جيانا</b><small data-i18n="brand.store">ستور</small></span></a><p data-i18n="footer.about">تجربة تسوق بسيطة، منتجات مختارة، وخدمة تستحق ثقتك.</p></div>
+        <div><h3 data-i18n="footer.policies">الشروط والسياسات</h3><a href="#footer" data-i18n="footer.terms">شروط الاستخدام</a><a href="#footer" data-i18n="footer.returns">سياسة الاستبدال والاسترجاع</a><a href="#footer" data-i18n="footer.privacy">سياسة الخصوصية</a></div>
+        <div><h3 data-i18n="footer.store">عن المتجر</h3><a href="#top" data-i18n="footer.aboutLink">عن المتجر</a><a href="#featured" data-i18n="footer.payment">طرق الدفع</a><a href="#footer" data-i18n="footer.delivery">الشحن والتسليم</a></div>
+        <div><h3 data-i18n="footer.contact">تواصل معنا</h3><p data-i18n="footer.contactText">نحن هنا لمساعدتك في كل خطوة.</p><a href="mailto:hello@jianaa.com" data-i18n="footer.email">hello@jianaa.com</a><div class="socials"><a href="https://x.com/z_nsf2102?s=11" target="_blank" rel="noopener" aria-label="X">X</a><a href="https://www.tiktok.com/@xt8rtt" target="_blank" rel="noopener" aria-label="TikTok">♪</a></div></div>
+      </div>
+      <div class="container footer-bottom"><span data-i18n="footer.rights">© 2025 جيانا ستور. جميع الحقوق محفوظة.</span><span data-i18n="footer.made">صنع بحب للتسوق أسهل</span></div>
+    </footer>
+  </div>
+
+  <div class="drawer-backdrop" id="drawerBackdrop" hidden></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-labelledby="cartTitle" aria-hidden="true">
+    <div class="drawer-head"><div><p class="section-label" data-i18n="cart.kicker">مشترياتك</p><h2 id="cartTitle" data-i18n="cart.title">سلة التسوق</h2></div><button class="close-button" id="closeCart" type="button" aria-label="إغلاق" data-i18n-aria-label="common.close">×</button></div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-empty" id="cartEmpty"><div class="empty-mark" aria-hidden="true">ج</div><h3 data-i18n="cart.emptyTitle">السلة فارغة</h3><p data-i18n="cart.emptyText">أضف منتجاتك المفضلة وستظهر هنا.</p><button class="button button-outline" id="continueShopping" type="button" data-i18n="cart.continue">تصفح المنتجات</button></div>
+    <div class="cart-summary" id="cartSummary"><div><span data-i18n="cart.subtotal">المجموع</span><strong id="cartTotal">0 ر.س</strong></div><button class="button button-dark checkout-button" id="checkoutButton" type="button" data-i18n="cart.checkout">إتمام الطلب</button><small data-i18n="cart.note">الدفع عند الاستلام متاح داخل المملكة</small></div>
+  </aside>
+  <div class="product-modal-backdrop" id="productModalBackdrop" hidden></div>
+  <aside class="product-modal" id="productModal" role="dialog" aria-modal="true" aria-labelledby="detailTitle" aria-hidden="true">
+    <div class="product-modal-head"><div><p class="section-label" data-i18n="productDetails.kicker">تفاصيل المنتج</p><h2 id="detailTitle">معلومات المنتج</h2></div><button class="close-button" id="closeProductModal" type="button" aria-label="إغلاق" data-i18n-aria-label="common.close">×</button></div>
+    <div class="product-modal-scroll">
+      <div class="detail-media"><img id="detailImage" alt=""><span id="detailCategory"></span></div>
+      <div class="detail-copy">
+        <h3 id="detailTitle"></h3>
+        <div class="detail-rating" aria-label="تقييم المنتج" data-i18n-aria-label="productDetails.ratingGroup"><span id="detailStars" aria-hidden="true"></span><strong id="detailRating"></strong><span id="detailReviewCount"></span></div>
+        <p class="detail-description" id="detailDescription"></p>
+        <div class="detail-price-row"><strong id="detailPrice"></strong><span data-i18n="productDetails.shippingNote">شحن سريع والدفع عند الاستلام</span></div>
+        <button class="button button-dark detail-add" id="detailAdd" type="button"><span data-i18n="productDetails.add">أضف إلى السلة</span><span aria-hidden="true">+</span></button>
+        <section class="reviews-section" aria-labelledby="reviewsTitle"><div class="reviews-heading"><h3 id="reviewsTitle" data-i18n="productDetails.reviewsTitle">آراء العملاء</h3><span data-i18n="productDetails.verified">مراجعات موثوقة</span></div><div id="reviewList"></div></section>
+      </div>
+    </div>
+  </aside>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="main.js"></script>
+</body>
+</html>
